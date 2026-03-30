@@ -1,0 +1,7 @@
+2026-03-27 17:30:56,046 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-27 17:30:56,049 - FilesystemWatcher - INFO - Watching: C:\Users\Hp x360\Documents\GitHub\hackathon0-Personal-AI-Employee-FTEs\AI_Employee_Vault\Inbox
+2026-03-27 17:30:56,051 - FilesystemWatcher - ERROR - Fatal error: name 'time' is not defined
+2026-03-27 17:56:19,547 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-27 17:56:19,547 - FilesystemWatcher - INFO - Watching: AI_Employee_Vault\Inbox
+2026-03-27 18:01:04,088 - FilesystemWatcher - INFO - Processed: test_file.txt
+2026-03-27 18:30:13,524 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
